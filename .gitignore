@@ -1,0 +1,9 @@
+.vscode/
+.idea/
+*.o
+*.obj
+*.tmp
+*.log
+billing_cli
+billing_cli.exe
+.DS_Store
